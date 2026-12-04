@@ -4,4 +4,4 @@ Public page for customers and suppliers: company information, certifications, po
 
 Live at https://lexi-tafoya.github.io/
 
-Owner: Alexandra Tafoya, Quality Manager, quality@masterelectronics.com
+Owner: Alexandra Tafoya, Quality Manager, Compliance@meowintl.com
